@@ -1,0 +1,75 @@
+edge_id,source_node_id,target_node_id,relationship_label,evidence_tier
+e01,genesis_megafarm,stealth_validators,36.5M Branch -> 17 (-1:) Holdouts,PROVEN_ONCHAIN
+e02,genesis_megafarm,crown_stotz_payout,14.86M + 1.75M (31s / 3m 13s),PROVEN_ONCHAIN
+e03,crown_stotz_payout,kingsway_tonx_fleet,Stotz Group (26.00% Solo Veto),PROVEN_ONCHAIN
+e04,genesis_megafarm,telegram_fleet,Genesis -> Treasury & Reserves,PROVEN_ONCHAIN
+e05,genesis_megafarm,unnamed_otc_desks,42.42M OTC (Mar 2024),PROVEN_ONCHAIN
+e06,genesis_megafarm,otc_broker_escrow,856.6k (+2m 48s post-Stotz),PROVEN_ONCHAIN
+e07,otc_broker_escrow,crown_stotz_payout,81.4k Rebate -> Stotz (Aug 26),PROVEN_ONCHAIN
+e08,day1_validator_grant,sdg_testbed,"31,000 GRAM Closed-Loop Return (Jun 18)",PROVEN_ONCHAIN
+e09,sdg_testbed,day1_validator_grant,Day-1 Launch (+4s) -> 25k Grant,PROVEN_ONCHAIN
+e10,sdg_testbed,six_rack_farm,"100% Seeder (80 rigs, p = 1.6e-8)",PROVEN_ONCHAIN
+e11,sdg_testbed,nanosemantics_bridge,"Seeded 0:e9aabcc6 (Aug 20, 2020)",PROVEN_ONCHAIN
+e12,sdg_testbed,bastion_cayman,Zug / Cayman Documentary Lineage,CIRCUMSTANTIAL
+e13,six_rack_farm,nanosemantics_bridge,17.28M Vault -> 4 Zubarev Routes (23.3k),PROVEN_ONCHAIN
+e14,six_rack_farm,sister_treasury,Non-Zero Opcode Co-Funding Lock,PROVEN_ONCHAIN
+e15,six_rack_farm,wallet_2021_rail,99.96% Rail (1.537M GRAM),PROVEN_ONCHAIN
+e16,six_rack_farm,kraken_proxies,ETH Bridge -> $32.92M Loop,PROVEN_ONCHAIN
+e17,six_rack_farm,ftx_wton_deposit,Racks 4/5/6 -> FTX wTON,PROVEN_ONCHAIN
+e18,sister_treasury,ftx_wton_deposit,10M Vault -> 0xb4db -> FTX,PROVEN_ONCHAIN
+e19,early_syndicate_pool,ftx_wton_deposit,"322,094 wTON -> FTX Lock",PROVEN_ONCHAIN
+e20,ftx_wton_deposit,kraken_proxies,$4.10M Direct FTX USDT,PROVEN_ONCHAIN
+e21,sister_treasury,bsc_oracles,5/9 Founding ETH + 5/9 BSC Oracles,PROVEN_ONCHAIN
+e22,sister_treasury,korean_bne,11.92M Sister Validators -> BNE,PROVEN_ONCHAIN
+e23,sister_treasury,waiser_cactus,53.15M Gross -> Accumulator,PROVEN_ONCHAIN
+e24,early_core_devs,managed_early_voter,1 Dev Node Hosted | Boycotted 4.5x,PROVEN_ONCHAIN
+e25,kingsway_sleeve,kingsway_tonx_fleet,4-Fold Lock -> Kingsway (+17.98M),PROVEN_ONCHAIN
+e26,kingsway_sleeve,twinstake_uk,7/11 Hosted on Twinstake (9.97M),PROVEN_ONCHAIN
+e27,kingsway_tonx_fleet,telegram_fleet,Two Server Fleets = Nakamoto 2 (512.02M / 36.95%),PROVEN_ONCHAIN
+e28,kingsway_tonx_fleet,bitgo_custody,Cold Custody Perimeter,PROVEN_ONCHAIN
+e29,telegram_fleet,bitgo_custody,Cold Custody Perimeter,PROVEN_ONCHAIN
+e30,twinstake_uk,unnamed_otc_desks,Hosts OTC Clusters (16v),PROVEN_ONCHAIN
+e31,twinstake_uk,opaque_kyc_wall,Hosts Unlinked Buyer (8v),PROVEN_ONCHAIN
+e32,managed_early_voter,tonwhales_relay,June 2026 Relay Baton (Round 204 -> Round 205),PROVEN_ONCHAIN
+e33,tonstakers_defector,tonwhales_relay,+0.42% Round 205 Margin Cushion,PROVEN_ONCHAIN
+e34,tonstakers_defector,external_defi_retail,Public Retail + 5 Named Inst.,PROVEN_ONCHAIN
+e35,tonstakers_defector,opaque_kyc_wall,45.97M Residual KYC Whales,PROVEN_ONCHAIN
+e36,pantera_form_d,unnamed_otc_desks,0-GRAM SEC Form D Match (38.82M),CIRCUMSTANTIAL
+e37,sec_doc80_ubp_funding,sdg_testbed,100% Four Rooms / CHF 924k UBP,PROVEN_DOCUMENTARY
+e38,sec_doc80_ubp_funding,blackmoon_eth_bridge,Blackmoon Finance & VF Lineage,PROVEN_DOCUMENTARY
+e39,sec_doc80_ubp_funding,tonx_pipe_governance,"Hyman, Perekopsky, Seydak & Yun PIPE",PROVEN_DOCUMENTARY
+e40,blackmoon_eth_bridge,sister_treasury,$595.7k Hub -> 0x59e0 & $400k -> 0x869f,PROVEN_ONCHAIN
+e41,blackmoon_eth_bridge,kraken_proxies,$4.05M Hub & $10k Ops ↔ Proxy Dep.,PROVEN_ONCHAIN
+e42,freeton_genesis_validator,sister_treasury,"$5,436 Broxus Unlock -> 0xc4cb287b",PROVEN_ONCHAIN
+e43,freeton_genesis_validator,blackmoon_eth_bridge,1.0 ETH Gas Link (0x59e0 -> 0xc4cb),PROVEN_ONCHAIN
+e44,six_rack_farm,kudryavtsev_webcapital,1.67M L2 Investor (0:a98a ↔ 0x0d94),PROVEN_ONCHAIN
+e45,kudryavtsev_webcapital,target_global_akshin,$83.7k USDT -> Lobanov Safes,PROVEN_ONCHAIN
+e46,target_global_akshin,kudryavtsev_webcapital,$768.6k USDT (akshin.eth -> 0x0d94),PROVEN_ONCHAIN
+e47,target_global_akshin,kraken_proxies,$313.8k frol.eth & $115k Lobanov Dep.,PROVEN_ONCHAIN
+e48,sister_treasury,orbs_otc_2021,"$3.00M @ $0.70 (4.29M GRAM, Sep '21)",PROVEN_ONCHAIN
+e49,orbs_otc_2021,tonx_pipe_governance,Orbs Co-Founders $6.5M TONX PIPE,PROVEN_DOCUMENTARY
+e50,bsc_oracles,wallet_2021_rail,Oracle #4 Swept 140.4k -> 0:618ab7c4,PROVEN_ONCHAIN
+e51,early_core_devs,bsc_oracles,3/9 Makosov + 1/9 Emelyanenko (0/9 Ind.),PROVEN_ONCHAIN
+e52,telegram_fleet,tonx_pipe_governance,149.02M GRAM Settlement ($272.7M),PROVEN_ONCHAIN
+e53,crown_stotz_payout,tonx_pipe_governance,Crown $22M PIPE | Kingsway $118.1M,PROVEN_DOCUMENTARY
+e54,tonx_pipe_governance,kingsway_tonx_fleet,2026-08-10 Kingsway ASA Terminated,PROVEN_DOCUMENTARY
+e55,private_client_bank_axis,bastion_cayman,Schwarz & Schüpbach Took Over Feb '23,PROVEN_DOCUMENTARY
+e56,private_client_bank_axis,tonx_pipe_governance,Vy $58.3M + Schwarz $200k PIPE,PROVEN_DOCUMENTARY
+e57,live_bgp_isp_telemetry,telegram_fleet,Telegram Messenger 53/53 Active BGP,PROVEN_ONCHAIN
+e58,live_bgp_isp_telemetry,kingsway_tonx_fleet,Equinix 40/40 + TeraSwitch 47/48 (87/88),PROVEN_ONCHAIN
+e59,live_bgp_isp_telemetry,twinstake_uk,Twinstake 9/9 Active NL BGP Nodes,PROVEN_ONCHAIN
+e60,early_core_devs,telegram_fleet,"Dec 10, 2026 Core Exit: Telegram Leads",PROVEN_DOCUMENTARY
+e61,telegram_post_exit_locks,genesis_megafarm,+145s Minter & Dr.Elias 75h46m Lock,PROVEN_ONCHAIN
+e62,telegram_post_exit_locks,early_core_devs,54/83 TIPs Purged | MiKTeX Scrub,PROVEN_DOCUMENTARY
+e63,telegram_post_exit_locks,telegram_fleet,Dec 29 seq=36 & 54.35M Handover,PROVEN_ONCHAIN
+e64,telegram_fleet,fragment_stickers_dead_shell,Mid-Gag 0:2ecf -> Fragment/Stars/Ads,PROVEN_ONCHAIN
+e65,crown_stotz_payout,fragment_stickers_dead_shell,0:1f4e CEO-Term Signer | 41.5k Sweep,PROVEN_ONCHAIN
+e66,telegram_fleet,panama_triad_vara_ammer,RAZOR #155786173 | VARA | Shift4 8-K,PROVEN_DOCUMENTARY
+e67,sec_doc80_ubp_funding,panama_triad_vara_ammer,Doc 72 Victor Ammer -> ADGM TON DLT,PROVEN_DOCUMENTARY
+e68,tonwhales_relay,whales_epn_sanctions,Whales Corp AG UBOs (Canada ISC),PROVEN_DOCUMENTARY
+e69,tonstakers_defector,whales_epn_sanctions,Tonkeeper -> ePN DAO 35.9k Post-EU,PROVEN_ONCHAIN
+e70,bitgo_custody,kiln_custodial_faq,BitGo Call (May 13) + Kiln Custodial FAQ,PROVEN_DOCUMENTARY
+e71,kiln_custodial_faq,unnamed_otc_desks,30v Kiln Hosting (0:422e = Binance Hot),PROVEN_ONCHAIN
+e72,telegram_fleet,durov_audit_shield,0.00 GRAM Insider Cash -> 3 Pavel Wallets,PROVEN_ONCHAIN
+e73,genesis_megafarm,durov_audit_shield,0 Nikolai Wallets (create-wallet1 = Mike),PROVEN_ONCHAIN
+e74,telegram_fleet,gram_foundation_shell,"0/2,518 Insider Inflows | 0 Filings",PROVEN_ONCHAIN

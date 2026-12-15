@@ -1,0 +1,9 @@
+# Python 3.10+ standard library only.
+#
+# Zero third-party packages are required to run:
+#   - scripts/verify_offline.py    (offline ledger, boundary, graph & SHA-256 verifier)
+#   - scripts/verify_live.py       (live public mainnet, SEC EDGAR, GLEIF, RDAP & registry verifier)
+#   - scripts/build_sha256sums.py  (SHA256SUMS.txt manifest generator)
+#
+# All HTTP calls in scripts/verify_live.py use Python's built-in urllib.request.
+# Optional packages such as requests are NOT required.
